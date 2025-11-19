@@ -9,6 +9,8 @@ public class coopoo
 {
     // variables d'instance - remplacez l'exemple qui suit par le vôtre
     private int x;
+    // Bien la famille
+    
 
     /**
      * Constructeur d'objets de classe coopoo
@@ -20,7 +22,7 @@ public class coopoo
     }
 
     /**
-     * Un exemple de méthode - remplacez ce commentaire par le vôtre
+     * Un exemple de méthode - remplacez ce commentaire par le vôtre oui
      *
      * @param  y   le paramètre de la méthode
      * @return     la somme de x et de y
@@ -30,4 +32,5 @@ public class coopoo
         // Insérez votre code ici
         return x + y;
     }
+    
 }
